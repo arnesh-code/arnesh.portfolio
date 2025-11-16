@@ -270,6 +270,16 @@
             align-items: center;
         }
 
+        /* Nudge hero image and tags upward on larger screens so they align with the heading */
+        @media (min-width: 769px) {
+            .hero-image {
+                /* Keep the avatar vertically centered with the heading */
+                align-self: center;
+                transform: translateY(0);
+                transition: transform 0.25s ease;
+            }
+        }
+
         .hero-avatar {
             width: 400px;
             height: 400px;
@@ -333,6 +343,9 @@
             left: 0;
             animation-delay: 4s;
         }
+
+        /* reset floating tags to default alignment (they were originally positioned to align with the avatar)
+           no special upward nudges on large screens */
 
         @keyframes floatTag {
             0%, 100% { transform: translateY(0); }
@@ -924,7 +937,7 @@
             <li><a href="#about" onclick="closeMenu()">About</a></li>
             <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
             <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
-            <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
+            <li><a href="#experience" onclick="closeMenu()">My Journey</a></li>
             <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
         </ul>
     </nav>
@@ -1111,19 +1124,22 @@
         </div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- My Journey Section -->
     <section id="experience">
         <div class="section-header reveal">
             <h2 class="section-title">My Journey</h2>
-            <p class="section-subtitle">Experience and education timeline</p>
+            <p class="section-subtitle">Education and experiences that shaped me</p>
         </div>
         <div class="timeline">
             <div class="timeline-item reveal">
                 <div class="timeline-content">
                     <h3>Digital Marketing Executive</h3>
-                    <span class="company">Promoteyourads.com</span>
+                    <span class="company"><a href="https://promoteyourads.com/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; cursor: pointer; border-bottom: 2px solid var(--primary);">Promoteyourads.com</a></span>
                     <span class="date">May 2025 - August 2025</span>
                     <p>Leading digital campaigns, developing content strategies, and driving brand growth through innovative marketing solutions.</p>
+                    <a href="marketing-executive.html" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.95rem;">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </a>
                 </div>
                 <div class="timeline-dot"></div>
                 <div></div>
@@ -1131,19 +1147,25 @@
             <div class="timeline-item reveal">
                 <div></div>
                 <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <h3>BSc Computer Science</h3>
-                    <span class="company">SSM College (Periyar University)</span>
-                    <span class="date">2024 - 2027</span>
-                    <p>Building expertise in software development, web technologies, and artificial intelligence. IBM SkillBuild AI Certified.</p>
-                </div>
-            </div>
-            <div class="timeline-item reveal">
                 <div class="timeline-content">
                     <h3>Area Coordinator-Part time</h3>
                     <span class="company">International Republican Institute</span>
                     <span class="date">2023 - 2025</span>
                     <p>Led youth civic engagement initiatives and promoted democratic values across communities in Sri Lanka.</p>
+                    <a href="area-coordinator.html" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.95rem;">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </a>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <h3>BSc Computer Science</h3>
+                    <span class="company">SSM College (Periyar University)</span>
+                    <span class="date">2024 - 2027</span>
+                    <p>Building expertise in software development, web technologies, and artificial intelligence. IBM SkillBuild AI Certified.</p>
+                    <a href="computer-science.html" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.95rem;">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </a>
                 </div>
                 <div class="timeline-dot"></div>
                 <div></div>
@@ -1152,10 +1174,13 @@
                 <div></div>
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
-                    <h3>Head Prefect</h3>
+                    <h3>School Achievements</h3>
                     <span class="company">St. John Bosco College</span>
                     <span class="date">2022</span>
                     <p>Led student governance initiatives and achieved Best Result in G.C.E Advanced Level (2023).</p>
+                    <a href="head-prefect.html" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.95rem;">
+                        <i class="fas fa-arrow-right"></i> Learn More
+                    </a>
                 </div>
             </div>
         </div>
