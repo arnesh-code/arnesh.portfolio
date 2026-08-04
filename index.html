@@ -490,12 +490,18 @@
         }
 
         /* Project Card */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin: 3rem 0 0;
+        }
+
         .project-showcase {
             background: white;
             border-radius: 40px;
             overflow: hidden;
             box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
-            margin: 3rem 0;
         }
 
         .project-header {
@@ -1061,64 +1067,111 @@
     <!-- Projects Section -->
     <section id="projects">
         <div class="section-header reveal">
-            <h2 class="section-title">Featured Project</h2>
+            <h2 class="section-title">Featured Projects</h2>
             <p class="section-subtitle">Showcasing my best work</p>
         </div>
-        <div class="project-showcase reveal">
-            <div class="project-header">
-                <i class="fas fa-dumbbell"></i>
+        <div class="projects-grid">
+            <div class="project-showcase reveal">
+                <div class="project-header">
+                    <i class="fas fa-dumbbell"></i>
+                </div>
+                <div class="project-body">
+                    <h3>SB Fitzzz - Fitness Application</h3>
+                    <p class="project-description">
+                        A revolutionary React-based fitness application that transforms how users discover and engage with exercise routines. Features cutting-edge API integration, dynamic search capabilities, and immersive visual exploration of workouts.
+                    </p>
+                    <div class="tech-badges">
+                        <span class="tech-badge">React.js</span>
+                        <span class="tech-badge">JavaScript ES6+</span>
+                        <span class="tech-badge">REST APIs</span>
+                        <span class="tech-badge">React Router</span>
+                        <span class="tech-badge">Axios</span>
+                        <span class="tech-badge">RapidAPI</span>
+                        <span class="tech-badge">YouTube API</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature-item">
+                            <i class="fas fa-database"></i>
+                            <div class="feature-text">
+                                <h4>API Integration</h4>
+                                <p>Comprehensive exercise database from RapidAPI</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-search"></i>
+                            <div class="feature-text">
+                                <h4>Smart Search</h4>
+                                <p>Advanced filtering by body parts and equipment</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-images"></i>
+                            <div class="feature-text">
+                                <h4>Visual Galleries</h4>
+                                <p>Explore exercises through curated images</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fab fa-youtube"></i>
+                            <div class="feature-text">
+                                <h4>Video Integration</h4>
+                                <p>Related workout videos from YouTube</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cta-group" style="margin-top: 2rem;">
+                        <a href="https://drive.google.com/file/d/1xbzVoqxeJRnvsh0FWv5D16EOANfwZ8U8/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/arnesh-code/Gym" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
             </div>
-            <div class="project-body">
-                <h3>SB Fitzzz - Fitness Application</h3>
-                <p class="project-description">
-                    A revolutionary React-based fitness application that transforms how users discover and engage with exercise routines. Features cutting-edge API integration, dynamic search capabilities, and immersive visual exploration of workouts.
-                </p>
-                <div class="tech-badges">
-                    <span class="tech-badge">React.js</span>
-                    <span class="tech-badge">JavaScript ES6+</span>
-                    <span class="tech-badge">REST APIs</span>
-                    <span class="tech-badge">React Router</span>
-                    <span class="tech-badge">Axios</span>
-                    <span class="tech-badge">RapidAPI</span>
-                    <span class="tech-badge">YouTube API</span>
+            <div class="project-showcase reveal">
+                <div class="project-header">
+                    <i class="fas fa-box-open"></i>
                 </div>
-                <div class="project-features">
-                    <div class="feature-item">
-                        <i class="fas fa-database"></i>
-                        <div class="feature-text">
-                            <h4>API Integration</h4>
-                            <p>Comprehensive exercise database from RapidAPI</p>
+                <div class="project-body">
+                    <h3>Product Inventory Management</h3>
+                    <p class="project-description">
+                        A full-stack project for managing product inventory with CRUD operations, built and hosted on GitHub.
+                    </p>
+                    <div class="tech-badges">
+                        <span class="tech-badge">Full Stack</span>
+                        <span class="tech-badge">CRUD Operations</span>
+                        <span class="tech-badge">Inventory Management</span>
+                        <span class="tech-badge">GitHub Hosted</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature-item">
+                            <i class="fas fa-plus-circle"></i>
+                            <div class="feature-text">
+                                <h4>Create & Update</h4>
+                                <p>Add products quickly, then edit details in one place.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-trash-alt"></i>
+                            <div class="feature-text">
+                                <h4>Delete & Maintain</h4>
+                                <p>Remove obsolete inventory cleanly and efficiently.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-list-ul"></i>
+                            <div class="feature-text">
+                                <h4>Organized Listings</h4>
+                                <p>View products with stock levels and category details.</p>
+                            </div>
                         </div>
                     </div>
-                    <div class="feature-item">
-                        <i class="fas fa-search"></i>
-                        <div class="feature-text">
-                            <h4>Smart Search</h4>
-                            <p>Advanced filtering by body parts and equipment</p>
-                        </div>
+                    <div class="cta-group" style="margin-top: 2rem;">
+                        <a href="https://github.com/arnesh-code/product-inventory-management" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fas fa-external-link-alt"></i> View Project
+                        </a>
                     </div>
-                    <div class="feature-item">
-                        <i class="fas fa-images"></i>
-                        <div class="feature-text">
-                            <h4>Visual Galleries</h4>
-                            <p>Explore exercises through curated images</p>
-                        </div>
-                    </div>
-                    <div class="feature-item">
-                        <i class="fab fa-youtube"></i>
-                        <div class="feature-text">
-                            <h4>Video Integration</h4>
-                            <p>Related workout videos from YouTube</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="cta-group" style="margin-top: 2rem;">
-                    <a href="https://drive.google.com/file/d/1xbzVoqxeJRnvsh0FWv5D16EOANfwZ8U8/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                        <i class="fas fa-external-link-alt"></i> Live Demo
-                    </a>
-                    <a href="https://github.com/arnesh-code/Gym" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                        <i class="fab fa-github"></i> View Code
-                    </a>
                 </div>
             </div>
         </div>
