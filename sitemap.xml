@@ -1,18 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<?xml-stylesheet type="text/css" href="https://www.xml-sitemaps.com/css/sitemap.css"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
   <url>
-    <loc>https://arnesh-code.github.io/arnesh.portfolio/</loc>
+       <loc>https://arnesh-code.github.io/arnesh.portfolio/</loc>
+       <lastmod>2026-08-04T09:23:35+00:00</lastmod>
+       <priority>1.0000</priority>
   </url>
   <url>
-    <loc>https://arnesh-code.github.io/arnesh.portfolio/area-coordinator.html</loc>
+       <loc>https://arnesh-code.github.io/arnesh.portfolio/assets/Arnesh_Resume.pdf</loc>
+       <lastmod>2026-08-04T09:23:35+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://arnesh-code.github.io/arnesh.portfolio/computer-science.html</loc>
+       <loc>https://arnesh-code.github.io/arnesh.portfolio/marketing-executive.html</loc>
+       <lastmod>2026-08-04T09:23:35+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://arnesh-code.github.io/arnesh.portfolio/head-prefect.html</loc>
+       <loc>https://arnesh-code.github.io/arnesh.portfolio/area-coordinator.html</loc>
+       <lastmod>2026-08-04T09:23:35+00:00</lastmod>
+       <priority>0.8000</priority>
   </url>
   <url>
-    <loc>https://arnesh-code.github.io/arnesh.portfolio/marketing-executive.html</loc>
+       <loc>https://arnesh-code.github.io/arnesh.portfolio/computer-science.html</loc>
+       <lastmod>2026-08-04T09:23:35+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://arnesh-code.github.io/arnesh.portfolio/head-prefect.html</loc>
+       <lastmod>2026-08-04T09:23:35+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://arnesh-code.github.io/arnesh.portfolio/index.html</loc>
+       <lastmod>2026-08-04T09:23:35+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
 </urlset>
