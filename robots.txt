@@ -1,3 +1,6 @@
+# robots.txt — Arnesh Karunagaran portfolio
+# https://arnesh-code.github.io/arnesh.portfolio/
+
 User-agent: *
 Allow: /
 

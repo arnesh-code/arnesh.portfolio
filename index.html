@@ -4,986 +4,131 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arnesh Karunagaran – Portfolio</title>
-    <meta name="description" content="Explore Arnesh Karunagaran's portfolio showcasing software projects and creative branding." />
-        <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "name": "Arnesh Karunagaran",
-            "url": "https://arnesh-code.github.io/arnesh.portfolio/",
-            "sameAs": [
-                "https://www.linkedin.com/in/arnesh-karunagaran-656621333",
-                "https://github.com/arnesh-code"
-            ],
-            "jobTitle": "Computer Science Student & Digital Innovator"
-        }
-        </script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap');
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --primary: #6366f1;
-            --secondary: #a855f7;
-            --accent: #ec4899;
-            --dark: #0f172a;
-            --light: #f1f5f9;
-            --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        }
-
-        body {
-            font-family: 'Poppins', sans-serif;
-            background: #ffffff;
-            color: #1e293b;
-            overflow-x: hidden;
-            scroll-behavior: smooth;
-        }
-
-        /* Animated Gradient Background */
-        .bg-animated {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-            background: linear-gradient(-45deg, #667eea, #764ba2, #f093fb, #4facfe);
-            background-size: 400% 400%;
-            animation: gradientBG 15s ease infinite;
-        }
-
-        @keyframes gradientBG {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        /* Floating Shapes */
-        .shape {
-            position: absolute;
-            opacity: 0.1;
-            animation: float 20s infinite ease-in-out;
-        }
-
-        .shape-1 {
-            top: 10%;
-            left: 10%;
-            width: 100px;
-            height: 100px;
-            background: var(--primary);
-            border-radius: 50%;
-            animation-delay: 0s;
-        }
-
-        .shape-2 {
-            top: 60%;
-            right: 15%;
-            width: 150px;
-            height: 150px;
-            background: var(--secondary);
-            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
-            animation-delay: 2s;
-        }
-
-        .shape-3 {
-            bottom: 10%;
-            left: 20%;
-            width: 120px;
-            height: 120px;
-            background: var(--accent);
-            border-radius: 50%;
-            animation-delay: 4s;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translate(0, 0) rotate(0deg); }
-            25% { transform: translate(30px, -30px) rotate(90deg); }
-            50% { transform: translate(-20px, 20px) rotate(180deg); }
-            75% { transform: translate(20px, 30px) rotate(270deg); }
-        }
-
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            padding: 1.5rem 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            z-index: 1000;
-            background: rgba(255, 255, 255, 0.8);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-            transition: all 0.3s;
-        }
-
-        nav.scrolled {
-            padding: 1rem 5%;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
-        }
-
-        .logo {
-            font-size: 1.8rem;
-            font-weight: 900;
-            background: var(--gradient);
-            background-clip: text;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            cursor: pointer;
-        }
-
-        .nav-menu {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-        }
-
-        .nav-menu a {
-            color: #334155;
-            text-decoration: none;
-            font-weight: 600;
-            position: relative;
-            transition: color 0.3s;
-        }
-
-        .nav-menu a::before {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 3px;
-            background: var(--gradient);
-            transition: width 0.3s;
-            border-radius: 2px;
-        }
-
-        .nav-menu a:hover {
-            color: var(--primary);
-        }
-
-        .nav-menu a:hover::before {
-            width: 100%;
-        }
-
-        .menu-toggle {
-            display: none;
-            font-size: 1.5rem;
-            cursor: pointer;
-            color: var(--primary);
-        }
-
-        /* Hero Section */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 8rem 5% 4rem;
-            position: relative;
-        }
-
-        .hero-container {
-            max-width: 1400px;
-            width: 100%;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        .hero-content h1 {
-            font-size: clamp(2.5rem, 6vw, 5rem);
-            font-weight: 900;
-            line-height: 1.1;
-            margin-bottom: 1rem;
-            color: #0f172a;
-        }
-        .hero-content .highlight {
-            background: var(--gradient);
-            background-clip: text;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            display: inline-block;
-        }
-
-        .hero-content p {
-            font-size: 1.3rem;
-            color: #475569;
-            margin: 1.5rem 0 2rem;
-            line-height: 1.8;
-        }
-
-        .cta-group {
-            display: flex;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 1rem 2.5rem;
-            font-size: 1.1rem;
-            font-weight: 600;
-            text-decoration: none;
-            border-radius: 50px;
-            transition: all 0.3s;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            cursor: pointer;
-        }
-
-        .btn-primary {
-            background: var(--gradient);
-            color: white;
-            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
-        }
-
-        .btn-secondary {
-            background: white;
-            color: var(--primary);
-            border: 2px solid var(--primary);
-        }
-
-        .btn-secondary:hover {
-            background: var(--primary);
-            color: white;
-        }
-
-        /* Hero Image */
-        .hero-image {
-            position: relative;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        /* Nudge hero image and tags upward on larger screens so they align with the heading */
-        @media (min-width: 769px) {
-            .hero-image {
-                /* Keep the avatar vertically centered with the heading */
-                align-self: center;
-                transform: translateY(0);
-                transition: transform 0.25s ease;
-            }
-        }
-
-        .hero-avatar {
-            width: 400px;
-            height: 400px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(118, 75, 162, 0.2));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            animation: morphing 8s infinite ease-in-out;
-            box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
-        }
-
-        .hero-avatar img {
-            width: 100%;
-            height: 100%;
-            border-radius: 50%;
-            object-fit: cover;
-            display: block;
-        }
-
-        .hero-avatar i {
-            font-size: 10rem;
-            color: var(--primary);
-            opacity: 0.3;
-        }
-
-
-        @keyframes morphing {
-            0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
-            25% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
-            50% { border-radius: 50% 60% 30% 60% / 30% 60% 70% 40%; }
-            75% { border-radius: 60% 40% 60% 40% / 70% 30% 50% 60%; }
-        }
-
-        /* Floating Tags */
-        .floating-tag {
-            position: absolute;
-            background: white;
-            padding: 1rem 1.5rem;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            animation: floatTag 6s infinite ease-in-out;
-            font-weight: 600;
-        }
-
-        .tag-1 {
-            top: 10%;
-            left: -10%;
-            animation-delay: 0s;
-        }
-
-        .tag-2 {
-            top: 60%;
-            right: -10%;
-            animation-delay: 2s;
-        }
-
-        .tag-3 {
-            bottom: 20%;
-            left: 0;
-            animation-delay: 4s;
-        }
-
-        /* reset floating tags to default alignment (they were originally positioned to align with the avatar)
-           no special upward nudges on large screens */
-
-        @keyframes floatTag {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-20px); }
-        }
-
-        /* Section Styles */
-        section {
-            padding: 6rem 5%;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 4rem;
-        }
-
-        .section-title {
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            font-weight: 900;
-            margin-bottom: 1rem;
-            color: #0f172a;
-        }
-
-        .section-subtitle {
-            font-size: 1.2rem;
-            color: #64748b;
-        }
-
-        /* Stats Section */
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin: 4rem 0;
-        }
-
-        .stat-card {
-            background: white;
-            padding: 2.5rem;
-            border-radius: 30px;
-            text-align: center;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
-            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            overflow: hidden;
-            opacity: 0;
-            transform: translateY(20px);
-        }
-
-        .stat-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: var(--gradient);
-        }
-
-        .stat-card.show {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .stat-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
-        }
-
-        .stat-number {
-            font-size: 3rem;
-            font-weight: 900;
-            background: var(--gradient);
-            background-clip: text;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 0.5rem;
-        }
-
-        .stat-label {
-            font-size: 1.1rem;
-            color: #64748b;
-            font-weight: 600;
-        }
-
-        /* Skills Section */
-        .skills-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .skill-box {
-            background: white;
-            padding: 2.5rem;
-            border-radius: 30px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
-            transition: all 0.4s;
-        }
-
-        .skill-box:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
-        }
-
-        .skill-icon {
-            width: 70px;
-            height: 70px;
-            background: var(--gradient);
-            border-radius: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
-            color: white;
-            margin-bottom: 1.5rem;
-        }
-
-        .skill-box h3 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-            color: #0f172a;
-        }
-
-        .skill-list {
-            list-style: none;
-        }
-
-        .skill-list li {
-            padding: 0.8rem 0;
-            color: #64748b;
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            font-size: 1.05rem;
-        }
-
-        .skill-list li i {
-            color: var(--primary);
-        }
-
-        /* Project Card */
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 2.5rem;
-            margin: 3rem 0 0;
-        }
-
-        .project-showcase {
-            background: white;
-            border-radius: 40px;
-            overflow: hidden;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
-        }
-
-        .project-header {
-            height: 400px;
-            background: var(--gradient);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .project-header i {
-            font-size: 12rem;
-            color: rgba(255, 255, 255, 0.3);
-            animation: float 6s infinite ease-in-out;
-        }
-
-        .project-body {
-            padding: 3rem;
-        }
-
-        .project-body h3 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-            color: #0f172a;
-        }
-
-        .project-description {
-            font-size: 1.15rem;
-            color: #64748b;
-            line-height: 1.8;
-            margin-bottom: 2rem;
-        }
-
-        .tech-badges {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin: 2rem 0;
-        }
-
-        .tech-badge {
-            padding: 0.8rem 1.5rem;
-            background: #f1f5f9;
-            border-radius: 25px;
-            font-weight: 600;
-            color: var(--primary);
-            font-size: 0.95rem;
-            transition: all 0.3s;
-        }
-
-        .tech-badge:hover {
-            background: var(--gradient);
-            color: white;
-            transform: translateY(-3px);
-        }
-
-        .project-features {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-            margin: 2rem 0;
-        }
-
-        .feature-item {
-            display: flex;
-            align-items: start;
-            gap: 1rem;
-        }
-
-        .feature-item i {
-            color: var(--primary);
-            font-size: 1.5rem;
-            margin-top: 0.2rem;
-        }
-
-        .feature-text h4 {
-            font-size: 1.1rem;
-            margin-bottom: 0.3rem;
-            color: #0f172a;
-        }
-
-        .feature-text p {
-            color: #64748b;
-            font-size: 0.95rem;
-        }
-
-        /* Experience Timeline */
-        .timeline {
-            position: relative;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .timeline-item {
-            display: grid;
-            grid-template-columns: 1fr auto 1fr;
-            gap: 2rem;
-            margin-bottom: 3rem;
-            align-items: center;
-        }
-
-        .timeline-content {
-            background: white;
-            padding: 2rem;
-            border-radius: 30px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
-            transition: all 0.3s;
-        }
-
-        .timeline-content:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
-        }
-
-        .timeline-dot {
-            width: 20px;
-            height: 20px;
-            background: var(--gradient);
-            border-radius: 50%;
-            box-shadow: 0 0 0 8px rgba(102, 126, 234, 0.2);
-            position: relative;
-        }
-
-        .timeline-dot::before {
-            content: '';
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            width: 40px;
-            height: 40px;
-            background: rgba(102, 126, 234, 0.1);
-            border-radius: 50%;
-            transform: translate(-50%, -50%);
-            animation: pulse 2s infinite;
-        }
-
-        @keyframes pulse {
-            0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
-            50% { transform: translate(-50%, -50%) scale(1.5); opacity: 0; }
-        }
-
-        .timeline-item:nth-child(even) .timeline-content:first-child {
-            order: 3;
-        }
-
-        .timeline-content h3 {
-            font-size: 1.5rem;
-            color: #0f172a;
-            margin-bottom: 0.5rem;
-        }
-
-        .timeline-content .company {
-            color: var(--primary);
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            display: block;
-        }
-
-        .timeline-content .date {
-            color: #94a3b8;
-            font-size: 0.9rem;
-            margin-bottom: 1rem;
-            display: block;
-        }
-
-        .timeline-content p {
-            color: #64748b;
-            line-height: 1.6;
-        }
-
-        /* Contact Section */
-        .contact-container {
-            background: white;
-            padding: 4rem;
-            border-radius: 40px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
-            text-align: center;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin: 3rem 0;
-        }
-
-        .contact-card {
-            padding: 2rem;
-            border-radius: 20px;
-            background: #f8fafc;
-            transition: all 0.3s;
-        }
-
-        .contact-card:hover {
-            background: var(--gradient);
-            transform: translateY(-5px);
-        }
-
-        .contact-card:hover * {
-            color: white !important;
-        }
-
-        .contact-icon {
-            width: 60px;
-            height: 60px;
-            background: var(--gradient);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 1rem;
-            font-size: 1.5rem;
-            color: white;
-        }
-
-        .contact-card:hover .contact-icon {
-            background: white;
-        }
-
-        .contact-card:hover .contact-icon i {
-            color: var(--primary) !important;
-        }
-
-        .contact-card h3 {
-            font-size: 1.3rem;
-            margin-bottom: 0.5rem;
-            color: #0f172a;
-        }
-
-        .contact-card a {
-            color: #64748b;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 1.5rem;
-            margin-top: 3rem;
-        }
-
-        /* Make social icons perfectly round and responsive */
-        .social-btn {
-            width: 60px;
-            height: 60px;
-            min-width: 60px;
-            min-height: 60px;
-            aspect-ratio: 1 / 1;
-            border-radius: 50%;
-            background: var(--gradient);
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.25rem;
-            text-decoration: none;
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
-            padding: 0;
-            box-sizing: border-box;
-            overflow: hidden;
-        }
-
-        .social-btn i { line-height: 1; display: inline-block; }
-
-        .social-btn:hover {
-            transform: translateY(-5px) scale(1.08);
-            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.5);
-        }
-
-        /* Responsive adjustments to keep icons square on smaller screens */
-        @media (max-width: 768px) {
-            .social-links { gap: 1rem; }
-            .social-btn {
-                width: 48px;
-                height: 48px;
-                min-width: 48px;
-                min-height: 48px;
-                font-size: 1.05rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .social-links { gap: 0.75rem; }
-            .social-btn {
-                width: 40px;
-                height: 40px;
-                min-width: 40px;
-                min-height: 40px;
-                font-size: 0.95rem;
-            }
-        }
-
-        /* Footer */
-        footer {
-            background: #0f172a;
-            color: white;
-            text-align: center;
-            padding: 3rem 5%;
-        }
-
-        footer p {
-            opacity: 0.8;
-        }
-
-        /* Responsive */
-        @media (max-width: 1024px) {
-            .timeline-item {
-                grid-template-columns: 1fr;
-            }
-
-            .timeline-dot {
-                display: none;
-            }
-
-            .timeline-item:nth-child(even) .timeline-content:first-child {
-                order: 1;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .menu-toggle {
-                display: block;
-            }
-
-            .nav-menu {
-                position: fixed;
-                top: 80px;
-                left: -100%;
-                width: 100%;
-                height: calc(100vh - 80px);
-                background: rgba(255, 255, 255, 0.98);
-                backdrop-filter: blur(20px);
-                flex-direction: column;
-                padding: 3rem;
-                transition: left 0.3s;
-            }
-
-            .nav-menu.active {
-                left: 0;
-            }
-
-            .hero-container {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-
-            .hero-image {
-                order: -1;
-            }
-
-            .hero-avatar {
-                width: 300px;
-                height: 300px;
-            }
-
-            .hero-avatar i {
-                font-size: 6rem;
-            }
-
-            .cta-group {
-                justify-content: center;
-            }
-
-            .floating-tag {
-                display: none;
-            }
-        }
-
-        /* Scroll Reveal Animation */
-        /* About section animations */
-        .animate-text {
-            opacity: 0;
-            animation: fadeInLetters 1.5s forwards;
-            animation-delay: 0.5s;
-        }
-
-        .animate-stat {
-            opacity: 0;
-            transform: translateY(20px);
-            animation: fadeInUp 0.8s forwards;
-        }
-
-        .stat-card:nth-child(1) { animation-delay: 0.3s; }
-        .stat-card:nth-child(2) { animation-delay: 0.6s; }
-        .stat-card:nth-child(3) { animation-delay: 0.9s; }
-        .stat-card:nth-child(4) { animation-delay: 1.2s; }
-
-        @keyframes fadeInLetters {
-            0% {
-                opacity: 0;
-                transform: translateY(-20px);
-            }
-            100% {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes fadeInUp {
-            0% {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            100% {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Reset animations when element is in viewport */
-        #about.visible .animate-text,
-        #about.visible .animate-stat {
-            animation: none;
-            opacity: 1;
-            transform: translateY(0);
-        }
-    </style>
+    <meta name="description" content="Portfolio of Arnesh Karunagaran — Computer Science student in Namakkal, India. React and Python projects, digital marketing experience, and academic work." />
+    <meta name="author" content="Arnesh Karunagaran" />
+    <link rel="canonical" href="https://arnesh-code.github.io/arnesh.portfolio/">
+    <meta name="theme-color" content="#f7f6f2">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <!-- Social preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arnesh Karunagaran">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Arnesh Karunagaran – Portfolio">
+    <meta property="og:description" content="Portfolio of Arnesh Karunagaran — Computer Science student in Namakkal, India. React and Python projects, digital marketing experience, and academic work.">
+    <meta property="og:url" content="https://arnesh-code.github.io/arnesh.portfolio/">
+    <meta property="og:image" content="https://arnesh-code.github.io/arnesh.portfolio/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Arnesh Karunagaran — Computer Science Student and Digital Innovator">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Arnesh Karunagaran – Portfolio">
+    <meta name="twitter:description" content="Portfolio of Arnesh Karunagaran — Computer Science student in Namakkal, India. React and Python projects, digital marketing experience, and academic work.">
+    <meta name="twitter:image" content="https://arnesh-code.github.io/arnesh.portfolio/assets/og-image.jpg">
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Arnesh Karunagaran",
+      "url": "https://arnesh-code.github.io/arnesh.portfolio/",
+      "image": "https://arnesh-code.github.io/arnesh.portfolio/assets/profile-800.jpg",
+      "jobTitle": "Computer Science Student & Digital Innovator",
+      "email": "mailto:karunagaranarnesh@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "Namakkal", "addressCountry": "IN" },
+      "sameAs": [
+        "https://www.linkedin.com/in/arnesh-karunagaran-656621333",
+        "https://github.com/arnesh-code",
+        "https://x.com/Arnesh_01",
+        "https://www.instagram.com/arnesh_karunagaran"
+      ]
+    }
+    </script>
+    <link href="assets/css/site.css" rel="stylesheet">
 </head>
 <body>
+    <a class="skip-link" href="#home">Skip to content</a>
     <!-- Animated Background -->
     <div class="bg-animated"></div>
     
     <!-- Floating Shapes -->
-    <div class="shape shape-1"></div>
-    <div class="shape shape-2"></div>
-    <div class="shape shape-3"></div>
+    <div aria-hidden="true" class="shape shape-1"></div>
+    <div aria-hidden="true" class="shape shape-2"></div>
+    <div aria-hidden="true" class="shape shape-3"></div>
 
     <!-- Navigation -->
     <nav id="navbar">
-        <div class="logo">ARNESH</div>
-        <div class="menu-toggle" onclick="toggleMenu()">
-            <i class="fas fa-bars"></i>
-        </div>
+        <a href="#home" class="logo">ARNESH</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+            <i aria-hidden="true" class="fas fa-bars"></i>
+        </button>
         <ul class="nav-menu" id="navMenu">
-            <li><a href="#home" onclick="closeMenu()">Home</a></li>
-            <li><a href="#about" onclick="closeMenu()">About</a></li>
-            <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
-            <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
-            <li><a href="#experience" onclick="closeMenu()">My Journey</a></li>
-            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
 
+    <main id="main">
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-container">
             <div class="hero-content">
+                <div class="hero-eyebrow">Portfolio · 2026</div>
                 <h1>
-                    Hi, I'm <span class="highlight">Arnesh</span><br>
-                    Computer Science Student & Digital Innovator
+                    <span class="hero-name"><span class="highlight">Arnesh</span> Karunagaran</span>
+                    <span class="hero-role">Computer Science Student &amp; Digital Innovator</span>
                 </h1>
                 <p>
-                    Transforming ideas into reality through code and creativity. Building the next generation of digital experiences.
+                    I build responsive web applications and digital campaigns, pairing a Computer Science foundation with hands-on React and Python projects.
                 </p>
+                <div class="hero-meta">
+                    <span>Namakkal, India</span>
+                    <span>BSc Computer Science · 2027</span>
+                    <span>IBM SkillBuild AI Certified</span>
+                </div>
                 <div class="cta-group">
                     <a href="#projects" class="btn btn-primary">
-                        <i class="fas fa-rocket"></i> View My Work
+                        <i aria-hidden="true" class="fas fa-rocket"></i> View My Work
                     </a>
                     <a href="#contact" class="btn btn-secondary">
-                        <i class="fas fa-envelope"></i> Let's Talk
+                        <i aria-hidden="true" class="fas fa-envelope"></i> Let's Talk
                     </a>
                     <a href="assets/Arnesh_Resume.pdf" id="downloadResumeHero" class="btn btn-secondary" download>
-                        <i class="fas fa-download"></i> Download Resume
+                        <i aria-hidden="true" class="fas fa-download"></i> Download Resume
                     </a>
                 </div>
             </div>
             <div class="hero-image">
                 <div class="hero-avatar">
-                <img id="profilePic" src="assets/profile.jpg" alt="Arnesh Karunagaran" onerror="this.style.display='none'; document.getElementById('avatarIcon').style.display='block'">
-                <i id="avatarIcon" class="fas fa-code" style="display:none;"></i>
+                    <picture>
+                        <source srcset="assets/profile-800.webp" type="image/webp">
+                        <img id="profilePic" src="assets/profile-800.jpg" alt="Portrait of Arnesh Karunagaran" width="800" height="800" fetchpriority="high" decoding="async"
+                             onerror="this.style.display='none'; document.getElementById('avatarIcon').style.display='block'">
+                    </picture>
+                    <i id="avatarIcon" aria-hidden="true" class="fas fa-code" style="display:none;"></i>
                 </div>
                 <div class="floating-tag tag-1">
-                    <i class="fas fa-react" style="color: var(--primary);"></i> React.js
+                    <i aria-hidden="true" class="fas fa-react" style="color: var(--primary);"></i> React.js
                 </div>
                 <div class="floating-tag tag-2">
-                    <i class="fas fa-python" style="color: var(--secondary);"></i> Python
+                    <i aria-hidden="true" class="fas fa-python" style="color: var(--secondary);"></i> Python
                 </div>
                 <div class="floating-tag tag-3">
-                    <i class="fas fa-bullhorn" style="color: var(--accent);"></i> Marketing
+                    <i aria-hidden="true" class="fas fa-bullhorn" style="color: var(--accent);"></i> Marketing
                 </div>
             </div>
         </div>
@@ -992,8 +137,9 @@
     <!-- Stats Section -->
     <section id="about">
         <div class="section-header">
-            <h2 class="section-title animate-text">About Me</h2>
-            <p class="section-subtitle animate-text">Passionate about technology and innovation</p>
+            <span class="section-kicker">01 — About</span>
+            <h2 class="section-title animate-text">Profile</h2>
+            <p class="section-subtitle animate-text">A Computer Science student working across web development and digital marketing.</p>
         </div>
         <div class="stats-grid">
             <div class="stat-card animate-stat">
@@ -1009,8 +155,8 @@
                 <div class="stat-label">Years Experience</div>
             </div>
             <div class="stat-card animate-stat">
-                <div class="stat-number">3+</div>
-                <div class="stat-label">Major Projects</div>
+                <div class="stat-number">3</div>
+                <div class="stat-label">Featured Projects</div>
             </div>
         </div>
     </section>
@@ -1018,47 +164,51 @@
     <!-- Skills Section -->
     <section id="skills">
         <div class="section-header reveal">
-            <h2 class="section-title">My Expertise</h2>
+            <span class="section-kicker">02 — Expertise</span>
+            <h2 class="section-title">Skills &amp; Expertise</h2>
             <p class="section-subtitle">Technologies and skills I work with</p>
         </div>
         <div class="skills-container">
             <div class="skill-box reveal">
                 <div class="skill-icon">
-                    <i class="fas fa-code"></i>
+                    <i aria-hidden="true" class="fas fa-code"></i>
                 </div>
-                <h3>Web Development</h3>
+                <h3>Software Development</h3>
                 <ul class="skill-list">
-                    <li><i class="fas fa-check-circle"></i> React.js & Modern JavaScript</li>
-                    <li><i class="fas fa-check-circle"></i> HTML5 & CSS3</li>
-                    <li><i class="fas fa-check-circle"></i> Python Programming</li>
-                    <li><i class="fas fa-check-circle"></i> REST APIs Integration</li>
-                    <li><i class="fas fa-check-circle"></i> Responsive Design</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> React.js & Modern JavaScript</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> HTML5 & CSS3</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Python Programming</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Java &amp; C++</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Flutter &amp; Firebase</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> REST APIs Integration</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Node.js &amp; Express</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Responsive Design</li>
                 </ul>
             </div>
             <div class="skill-box reveal">
                 <div class="skill-icon">
-                    <i class="fas fa-bullhorn"></i>
+                    <i aria-hidden="true" class="fas fa-bullhorn"></i>
                 </div>
                 <h3>Digital Marketing</h3>
                 <ul class="skill-list">
-                    <li><i class="fas fa-check-circle"></i> Campaign Strategy</li>
-                    <li><i class="fas fa-check-circle"></i> Social Media Marketing</li>
-                    <li><i class="fas fa-check-circle"></i> Content Creation</li>
-                    <li><i class="fas fa-check-circle"></i> SEO & Analytics</li>
-                    <li><i class="fas fa-check-circle"></i> Brand Development</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Campaign Strategy</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Social Media Marketing</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Content Creation</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> SEO & Analytics</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Brand Development</li>
                 </ul>
             </div>
             <div class="skill-box reveal">
                 <div class="skill-icon">
-                    <i class="fas fa-lightbulb"></i>
+                    <i aria-hidden="true" class="fas fa-lightbulb"></i>
                 </div>
                 <h3>Leadership & Soft Skills</h3>
                 <ul class="skill-list">
-                    <li><i class="fas fa-check-circle"></i> Project Management</li>
-                    <li><i class="fas fa-check-circle"></i> Team Collaboration</li>
-                    <li><i class="fas fa-check-circle"></i> Problem Solving</li>
-                    <li><i class="fas fa-check-circle"></i> Strategic Planning</li>
-                    <li><i class="fas fa-check-circle"></i> Fast Learner</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Project Management</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Team Collaboration</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Problem Solving</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Strategic Planning</li>
+                    <li><i aria-hidden="true" class="fas fa-check-circle"></i> Fast Learner</li>
                 </ul>
             </div>
         </div>
@@ -1067,13 +217,63 @@
     <!-- Projects Section -->
     <section id="projects">
         <div class="section-header reveal">
-            <h2 class="section-title">Featured Projects</h2>
-            <p class="section-subtitle">Showcasing my best work</p>
+            <span class="section-kicker">03 — Work</span>
+            <h2 class="section-title">Selected Projects</h2>
+            <p class="section-subtitle">Recent builds, from a Flutter finance app to full-stack inventory tooling.</p>
         </div>
         <div class="projects-grid">
+            <div class="project-showcase project-showcase--wide reveal">
+                <div class="project-header">
+                    <i aria-hidden="true" class="fas fa-wallet"></i>
+                </div>
+                <div class="project-body">
+                    <h3>My Money – Personal Finance App</h3>
+                    <p class="project-description">
+                        A free Android app for tracking daily income and expenses, setting monthly budgets, and seeing exactly where the money goes. Built with Flutter and Firebase, with per-user cloud sync, multi-currency entries, and light and dark themes.
+                    </p>
+                    <div class="tech-badges">
+                        <span class="tech-badge">Flutter</span>
+                        <span class="tech-badge">Firebase Auth</span>
+                        <span class="tech-badge">Cloud Firestore</span>
+                        <span class="tech-badge">Google Sign-In</span>
+                        <span class="tech-badge">Android</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature-item">
+                            <i aria-hidden="true" class="fas fa-receipt"></i>
+                            <div class="feature-text">
+                                <h4>Expense Tracking</h4>
+                                <p>Log income and expenses with a running balance and full history.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i aria-hidden="true" class="fas fa-chart-pie"></i>
+                            <div class="feature-text">
+                                <h4>Budgets &amp; Analysis</h4>
+                                <p>Monthly and per-category limits with live progress and summaries.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i aria-hidden="true" class="fas fa-globe"></i>
+                            <div class="feature-text">
+                                <h4>Multi-Currency</h4>
+                                <p>Each transaction keeps its own currency code across the app.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cta-group">
+                        <a href="https://my-money-website-nine.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i aria-hidden="true" class="fas fa-arrow-up-right-from-square"></i> Visit Website
+                        </a>
+                        <a href="https://github.com/arnesh-code/my-money-app/releases" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i aria-hidden="true" class="fab fa-android"></i> Download App
+                        </a>
+                    </div>
+                </div>
+            </div>
             <div class="project-showcase reveal">
                 <div class="project-header">
-                    <i class="fas fa-dumbbell"></i>
+                    <i aria-hidden="true" class="fas fa-dumbbell"></i>
                 </div>
                 <div class="project-body">
                     <h3>SB Fitzzz - Fitness Application</h3>
@@ -1091,47 +291,47 @@
                     </div>
                     <div class="project-features">
                         <div class="feature-item">
-                            <i class="fas fa-database"></i>
+                            <i aria-hidden="true" class="fas fa-database"></i>
                             <div class="feature-text">
                                 <h4>API Integration</h4>
                                 <p>Comprehensive exercise database from RapidAPI</p>
                             </div>
                         </div>
                         <div class="feature-item">
-                            <i class="fas fa-search"></i>
+                            <i aria-hidden="true" class="fas fa-search"></i>
                             <div class="feature-text">
                                 <h4>Smart Search</h4>
                                 <p>Advanced filtering by body parts and equipment</p>
                             </div>
                         </div>
                         <div class="feature-item">
-                            <i class="fas fa-images"></i>
+                            <i aria-hidden="true" class="fas fa-images"></i>
                             <div class="feature-text">
                                 <h4>Visual Galleries</h4>
                                 <p>Explore exercises through curated images</p>
                             </div>
                         </div>
                         <div class="feature-item">
-                            <i class="fab fa-youtube"></i>
+                            <i aria-hidden="true" class="fab fa-youtube"></i>
                             <div class="feature-text">
                                 <h4>Video Integration</h4>
                                 <p>Related workout videos from YouTube</p>
                             </div>
                         </div>
                     </div>
-                    <div class="cta-group" style="margin-top: 2rem;">
+                    <div class="cta-group">
                         <a href="https://drive.google.com/file/d/1xbzVoqxeJRnvsh0FWv5D16EOANfwZ8U8/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                            <i class="fas fa-external-link-alt"></i> Live Demo
+                            <i aria-hidden="true" class="fas fa-circle-play"></i> Watch Demo
                         </a>
                         <a href="https://github.com/arnesh-code/Gym" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                            <i class="fab fa-github"></i> View Code
+                            <i aria-hidden="true" class="fab fa-github"></i> View Code
                         </a>
                     </div>
                 </div>
             </div>
             <div class="project-showcase reveal">
                 <div class="project-header">
-                    <i class="fas fa-box-open"></i>
+                    <i aria-hidden="true" class="fas fa-box-open"></i>
                 </div>
                 <div class="project-body">
                     <h3>Product Inventory Management</h3>
@@ -1146,30 +346,30 @@
                     </div>
                     <div class="project-features">
                         <div class="feature-item">
-                            <i class="fas fa-plus-circle"></i>
+                            <i aria-hidden="true" class="fas fa-plus-circle"></i>
                             <div class="feature-text">
                                 <h4>Create & Update</h4>
                                 <p>Add products quickly, then edit details in one place.</p>
                             </div>
                         </div>
                         <div class="feature-item">
-                            <i class="fas fa-trash-alt"></i>
+                            <i aria-hidden="true" class="fas fa-trash-alt"></i>
                             <div class="feature-text">
                                 <h4>Delete & Maintain</h4>
                                 <p>Remove obsolete inventory cleanly and efficiently.</p>
                             </div>
                         </div>
                         <div class="feature-item">
-                            <i class="fas fa-list-ul"></i>
+                            <i aria-hidden="true" class="fas fa-list-ul"></i>
                             <div class="feature-text">
                                 <h4>Organized Listings</h4>
                                 <p>View products with stock levels and category details.</p>
                             </div>
                         </div>
                     </div>
-                    <div class="cta-group" style="margin-top: 2rem;">
+                    <div class="cta-group">
                         <a href="https://github.com/arnesh-code/product-inventory-management" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                            <i class="fas fa-external-link-alt"></i> View Project
+                            <i aria-hidden="true" class="fas fa-external-link-alt"></i> View Project
                         </a>
                     </div>
                 </div>
@@ -1180,8 +380,9 @@
     <!-- My Journey Section -->
     <section id="experience">
         <div class="section-header reveal">
-            <h2 class="section-title">My Journey</h2>
-            <p class="section-subtitle">Education and experiences that shaped me</p>
+            <span class="section-kicker">04 — Experience</span>
+            <h2 class="section-title">Experience &amp; Education</h2>
+            <p class="section-subtitle">Roles and study that shaped how I work.</p>
         </div>
         <div class="timeline">
             <div class="timeline-item reveal">
@@ -1190,8 +391,8 @@
                     <span class="company"><a href="https://promoteyourads.com/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; cursor: pointer; border-bottom: 2px solid var(--primary);">Promoteyourads.com</a></span>
                     <span class="date">May 2025 - August 2025</span>
                     <p>Leading digital campaigns, developing content strategies, and driving brand growth through innovative marketing solutions.</p>
-                    <a href="marketing-executive.html" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.95rem;">
-                        <i class="fas fa-arrow-right"></i> Learn More
+                    <a href="marketing-executive.html" class="btn btn-secondary">
+                        <i aria-hidden="true" class="fas fa-arrow-right"></i> Marketing Role
                     </a>
                 </div>
                 <div class="timeline-dot"></div>
@@ -1205,8 +406,8 @@
                     <span class="company">International Republican Institute</span>
                     <span class="date">2023 - 2025</span>
                     <p>Led youth civic engagement initiatives and promoted democratic values across communities in Sri Lanka.</p>
-                    <a href="area-coordinator.html" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.95rem;">
-                        <i class="fas fa-arrow-right"></i> Learn More
+                    <a href="area-coordinator.html" class="btn btn-secondary">
+                        <i aria-hidden="true" class="fas fa-arrow-right"></i> Coordinator Role
                     </a>
                 </div>
             </div>
@@ -1216,8 +417,8 @@
                     <span class="company">SSM College (Periyar University)</span>
                     <span class="date">2024 - 2027</span>
                     <p>Building expertise in software development, web technologies, and artificial intelligence. IBM SkillBuild AI Certified.</p>
-                    <a href="computer-science.html" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.95rem;">
-                        <i class="fas fa-arrow-right"></i> Learn More
+                    <a href="computer-science.html" class="btn btn-secondary">
+                        <i aria-hidden="true" class="fas fa-arrow-right"></i> Degree Details
                     </a>
                 </div>
                 <div class="timeline-dot"></div>
@@ -1231,8 +432,8 @@
                     <span class="company">St. John Bosco College</span>
                     <span class="date">2022</span>
                     <p>Led student governance initiatives and achieved Best Result in G.C.E Advanced Level (2023).</p>
-                    <a href="head-prefect.html" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.95rem;">
-                        <i class="fas fa-arrow-right"></i> Learn More
+                    <a href="head-prefect.html" class="btn btn-secondary">
+                        <i aria-hidden="true" class="fas fa-arrow-right"></i> School Achievements
                     </a>
                 </div>
             </div>
@@ -1242,246 +443,64 @@
     <!-- Contact Section -->
     <section id="contact">
         <div class="section-header reveal">
-            <h2 class="section-title">Let's Connect</h2>
-            <p class="section-subtitle">Ready to work together? Get in touch!</p>
+            <span class="section-kicker">05 — Contact</span>
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">The fastest way to get in touch.</p>
         </div>
         <div class="contact-container reveal">
             <div class="contact-grid">
                 <div class="contact-card">
                     <div class="contact-icon">
-                        <i class="fas fa-envelope"></i>
+                        <i aria-hidden="true" class="fas fa-envelope"></i>
                     </div>
                     <h3>Email</h3>
-                    <a href="mailto:karunagaranarnesh@gmail.com">Contact Me</a>
+                    <a href="mailto:karunagaranarnesh@gmail.com">karunagaranarnesh@gmail.com</a>
                 </div>
                 <div class="contact-card">
                     <div class="contact-icon">
-                        <i class="fas fa-phone"></i>
+                        <i aria-hidden="true" class="fas fa-phone"></i>
                     </div>
                     <h3>Phone</h3>
                     <a href="tel:+919345904473">+91 93459 04473</a>
                 </div>
                 <div class="contact-card">
                     <div class="contact-icon">
-                        <i class="fas fa-map-marker-alt"></i>
+                        <i aria-hidden="true" class="fas fa-map-marker-alt"></i>
                     </div>
                     <h3>Location</h3>
-                    <p style="color: #64748b;">Namakkal, India</p>
+                    <p>Namakkal, India</p>
                 </div>
             </div>
-            <div style="text-align: center; margin-top: 1.5rem;">
+            <div class="contact-cta">
                 <a href="assets/Arnesh_Resume.pdf" id="downloadResumeContact" class="btn btn-primary" download>
-                    <i class="fas fa-download"></i> Download Resume
+                    <i aria-hidden="true" class="fas fa-download"></i> Download Resume
                 </a>
             </div>
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/arnesh-karunagaran-656621333?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" class="social-btn">
-                    <i class="fab fa-linkedin-in"></i>
+                <a href="https://www.linkedin.com/in/arnesh-karunagaran-656621333" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Arnesh on LinkedIn">
+                    <i aria-hidden="true" class="fab fa-linkedin-in"></i>
                 </a>
-                <a href="https://github.com/arnesh-code" target="_blank" class="social-btn">
-                    <i class="fab fa-github"></i>
+                <a href="https://github.com/arnesh-code" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Arnesh on GitHub">
+                    <i aria-hidden="true" class="fab fa-github"></i>
                 </a>
-                <a href="https://x.com/Arnesh_01?t=L_5i2sqFBYbgVe6eo5eAww&s=09" target="_blank" class="social-btn">
-                    <i class="fab fa-twitter"></i>
+                <a href="https://x.com/Arnesh_01" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Arnesh on X">
+                    <i aria-hidden="true" class="fab fa-x-twitter"></i>
                 </a>
-                <a href="https://www.instagram.com/arnesh_karunagaran?igsh=eW1weWZ2eHR4ZnUx" target="_blank" class="social-btn">
-                    <i class="fab fa-instagram"></i>
+                <a href="https://www.instagram.com/arnesh_karunagaran" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Arnesh on Instagram">
+                    <i aria-hidden="true" class="fab fa-instagram"></i>
                 </a>
             </div>
         </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer>
-        <p>&copy; 2025 © Arnesh Karunagaran. Engineered with elegance and empathy</p>
-        <p style="margin-top: 1rem; opacity: 0.6;">Building the future, one line at a time.</p>
+        <p>&copy; 2026 Arnesh Karunagaran. Engineered with elegance and empathy</p>
+        <p>Building the future, one line at a time.</p>
     </footer>
 
-    <script>
-        // About section animations
-        const aboutSection = document.getElementById('about');
-        
-        // Function to restart animations
-        function restartAnimations() {
-            const animatedElements = aboutSection.querySelectorAll('.animate-text, .animate-stat');
-            animatedElements.forEach(element => {
-                element.style.animation = 'none';
-                element.offsetHeight; // Trigger reflow
-                element.style.animation = null;
-            });
-        }
-
-        // Intersection Observer for about section
-        const aboutObserver = new IntersectionObserver((entries) => {
-            if (entries[0].isIntersecting) {
-                aboutSection.classList.add('visible');
-                restartAnimations();
-            }
-        }, { threshold: 0.2 });
-
-        aboutObserver.observe(aboutSection);
-
-        // Initial animation trigger
-        setTimeout(restartAnimations, 500);
-
-        // Resume availability check - hide download links if file missing
-        (function checkResume() {
-            const resumePath = 'assets/Arnesh_Resume.pdf';
-            const heroLink = document.getElementById('downloadResumeHero');
-            const contactLink = document.getElementById('downloadResumeContact');
-            if (!heroLink && !contactLink) return;
-
-            // Try fetching HEAD to verify file exists. If the request fails (e.g. file://), silently keep links — server will handle.
-            fetch(resumePath, { method: 'HEAD' })
-                .then(res => {
-                    if (!res.ok) {
-                        if (heroLink) heroLink.style.display = 'none';
-                        if (contactLink) contactLink.style.display = 'none';
-                    } else {
-                        // set a friendly filename for download
-                        if (heroLink) heroLink.setAttribute('download', 'Arnesh_Karunagaran_Resume.pdf');
-                        if (contactLink) contactLink.setAttribute('download', 'Arnesh_Karunagaran_Resume.pdf');
-                    }
-                })
-                .catch(() => {
-                    // On fetch error (e.g., opened via file://) we won't hide links because they might still work when served.
-                });
-        })();
-
-        // Navbar scroll effect
-        window.addEventListener('scroll', () => {
-            const navbar = document.getElementById('navbar');
-            if (window.scrollY > 50) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-        });
-
-        // Mobile menu toggle
-        function toggleMenu() {
-            const navMenu = document.getElementById('navMenu');
-            const menuToggle = document.querySelector('.menu-toggle i');
-            navMenu.classList.toggle('active');
-            
-            if (navMenu.classList.contains('active')) {
-                menuToggle.classList.remove('fa-bars');
-                menuToggle.classList.add('fa-times');
-            } else {
-                menuToggle.classList.remove('fa-times');
-                menuToggle.classList.add('fa-bars');
-            }
-        }
-
-        function closeMenu() {
-            const navMenu = document.getElementById('navMenu');
-            const menuToggle = document.querySelector('.menu-toggle i');
-            navMenu.classList.remove('active');
-            menuToggle.classList.remove('fa-times');
-            menuToggle.classList.add('fa-bars');
-        }
-
-        // Smooth scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Scroll reveal animation
-        function reveal() {
-            const reveals = document.querySelectorAll('.reveal');
-            
-            reveals.forEach(element => {
-                const windowHeight = window.innerHeight;
-                const elementTop = element.getBoundingClientRect().top;
-                const elementVisible = 150;
-                
-                if (elementTop < windowHeight - elementVisible) {
-                    element.classList.add('active');
-                }
-            });
-        }
-
-        window.addEventListener('scroll', reveal);
-        reveal(); // Initial check
-
-        // Parallax effect for shapes
-        window.addEventListener('mousemove', (e) => {
-            const shapes = document.querySelectorAll('.shape');
-            const x = e.clientX / window.innerWidth;
-            const y = e.clientY / window.innerHeight;
-            
-            shapes.forEach((shape, index) => {
-                const speed = (index + 1) * 30;
-                const xPos = (x - 0.5) * speed;
-                const yPos = (y - 0.5) * speed;
-                shape.style.transform = `translate(${xPos}px, ${yPos}px)`;
-            });
-        });
-
-        // Counter animation for stats
-        function animateCounter(element, target) {
-            let current = 0;
-            const increment = target / 100;
-            const timer = setInterval(() => {
-                current += increment;
-                if (current >= target) {
-                    element.textContent = target + (element.textContent.includes('+') ? '+' : '');
-                    clearInterval(timer);
-                } else {
-                    element.textContent = Math.floor(current) + (element.textContent.includes('+') ? '+' : '');
-                }
-            }, 20);
-        }
-
-        // Trigger counter animation when stats section is visible
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const statNumbers = entry.target.querySelectorAll('.stat-number');
-                    statNumbers.forEach(stat => {
-                        const target = parseInt(stat.textContent);
-                        animateCounter(stat, target);
-                    });
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.5 });
-
-        const statsSection = document.querySelector('.stats-grid');
-        if (statsSection) {
-            observer.observe(statsSection);
-        }
-
-        // Add active class to nav links on scroll
-        window.addEventListener('scroll', () => {
-            const sections = document.querySelectorAll('section');
-            const navLinks = document.querySelectorAll('.nav-menu a');
-            
-            let current = '';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop;
-                const sectionHeight = section.clientHeight;
-                if (window.scrollY >= (sectionTop - 200)) {
-                    current = section.getAttribute('id');
-                }
-            });
-            
-            navLinks.forEach(link => {
-                link.style.color = '#334155';
-                if (link.getAttribute('href').slice(1) === current) {
-                    link.style.color = '#6366f1';
-                }
-            });
-        });
-    </script>
+        <script src="assets/js/site.js" defer></script>
 </body>
 </html>
